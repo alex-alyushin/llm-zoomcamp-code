@@ -1,0 +1,19 @@
+.env
+
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Jupyter Notebook
+**/.ipynb_checkpoints/
+
+# Virtual environments
+.venv
+
+# sqlitesearch db
+**/faq.db-*
+**/faq.db
