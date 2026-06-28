@@ -17,3 +17,5 @@ wheels/
 # sqlitesearch db
 **/faq.db-*
 **/faq.db
+**/faq_vectors_2.db-*
+**/faq_vectors_2.db

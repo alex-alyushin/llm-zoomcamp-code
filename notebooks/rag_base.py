@@ -76,8 +76,6 @@ class RAGBase:
             messages=messages
         )
 
-        print(response.usage)
-
         return response.choices[0].message.content
 
     def rag(self, query):
