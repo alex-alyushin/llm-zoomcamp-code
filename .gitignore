@@ -1,21 +1,11 @@
-.env
-
-# Python-generated files
-__pycache__/
-*.py[oc]
-build/
-dist/
-wheels/
-*.egg-info
-
-# Jupyter Notebook
-**/.ipynb_checkpoints/
-
-# Virtual environments
 .venv
 
+**/.env
+**/.env.kestra
+
+**/.ipynb_checkpoints/
+**/__pycache__/
+
 # sqlitesearch db
-**/faq.db-*
-**/faq.db
-**/faq_vectors_2.db-*
-**/faq_vectors_2.db
+**/faq.db*
+**/faq_vectors_2.db*
