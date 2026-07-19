@@ -2,6 +2,7 @@
 
 **/.env
 **/.env.kestra
+**/.env.app
 
 **/.ipynb_checkpoints/
 **/__pycache__/
@@ -9,3 +10,5 @@
 # sqlitesearch db
 **/faq.db*
 **/faq_vectors_2.db*
+
+.vscode
